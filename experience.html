@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience Kyrgyzstan | Activities & Cuisine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .food-card:hover .food-overlay {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans">
+
+    <nav class="fixed w-full z-50 px-6 py-4">
+        <div class="max-w-7xl mx-auto glass-nav rounded-2xl px-6 py-3 flex justify-between items-center shadow-2xl">
+            <a href="index.html" class="text-2xl font-black text-white">KYRGYZ<span class="text-red-500">STAN</span></a>
+            <div class="hidden md:flex space-x-8 font-medium text-white/90">
+                <a href="index.html" class="hover:text-red-400 transition">Home</a>
+                <a href="about.html" class="hover:text-red-400 transition">About</a>
+                <a href="experience.html" class="text-red-400">Experience</a>
+                <a href="destinations.html" class="hover:text-red-400 transition">Destinations</a>
+            </div>
+            <a href="contact.html" class="bg-red-600 text-white px-5 py-2 rounded-xl font-bold hover:scale-105 transition shadow-lg shadow-red-900/20">Book Trip</a>
+        </div>
+    </nav>
+
+    <header class="relative h-[60vh] flex items-center justify-center overflow-hidden">
+        <img src="https://www.snoezelsontheroad.com/wp-content/uploads/2025/01/karavanserai-tash-1-scaled.jpg" class="absolute inset-0 w-full h-full object-cover scale-105" alt="Horse trekking">
+        <div class="absolute inset-0 bg-gradient-to-b from-slate-900/60 to-slate-50"></div>
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-5xl md:text-7xl font-black text-white mb-4 drop-shadow-2xl">Live the <span class="text-emerald-400">Adventure</span></h1>
+            <p class="text-xl text-white/90 max-w-2xl mx-auto">From ancient hunting traditions to legendary nomadic feasts.</p>
+        </div>
+    </header>
+
+    <section class="max-w-7xl mx-auto py-24 px-6">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+            <div class="max-w-xl">
+                <h2 class="text-4xl font-black text-slate-800 mb-4">Unforgettable Pursuits</h2>
+                <p class="text-slate-500">Whether you seek high-octane mountain sports or the quiet serenity of a lakeside yurt, Kyrgyzstan offers a raw, authentic connection to the earth.</p>
+            </div>
+            <div class="hidden md:block h-px flex-grow bg-slate-200 mx-10 mb-5"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="group bg-white rounded-[2.5rem] overflow-hidden shadow-lg border border-slate-100 hover:shadow-2xl transition-all duration-500">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://theplanetd.com/images/Eagle-Hunters-Kyrgyzstan-12-940x627.jpg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-black uppercase text-slate-800">Traditional</div>
+                </div>
+                <div class="p-8">
+                    <h3 class="text-2xl font-bold mb-3">Salburun (Eagle Hunting)</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Witness the ancient bond between hunter and bird. Trained Berkut (Golden Eagles) hunt alongside Taigan hounds in a tradition dating back to the Scythian era.</p>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-[2.5rem] overflow-hidden shadow-lg border border-slate-100 hover:shadow-2xl transition-all duration-500">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://www.himalayaheart.com/public/uploads/trekking.jpg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute top-4 left-4 bg-emerald-600 px-3 py-1 rounded-full text-xs font-black uppercase text-white">Best Seller</div>
+                </div>
+                <div class="p-8">
+                    <h3 class="text-2xl font-bold mb-3">High Altitude Trekking</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">The horse is the "wings of the nomad." Journey through the Arpa Valley or Song-Kul, crossing 3,000m passes and sleeping in yurt camps along the way.</p>
+                </div>
+            </div>
+
+            <div class="group bg-white rounded-[2.5rem] overflow-hidden shadow-lg border border-slate-100 hover:shadow-2xl transition-all duration-500">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://www.asiaforadventure.net/wp-content/uploads/Skiing-in-Karakol.jpg" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute top-4 left-4 bg-blue-500 px-3 py-1 rounded-full text-xs font-black uppercase text-white">Winter</div>
+                </div>
+                <div class="p-8">
+                    <h3 class="text-2xl font-bold mb-3">Karakol Skiing</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Experience the highest ski resort in Central Asia. With incredible powder and views of the Issyk-Kul lake, it's a hidden paradise for winter sports fans.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-slate-900 py-24 px-6 overflow-hidden relative">
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-red-600/10 rounded-full blur-[120px]"></div>
+
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center mb-20">
+                <span class="text-red-500 font-bold tracking-[0.3em] uppercase text-sm">Culinary Heritage</span>
+                <h2 class="text-4xl md:text-6xl font-black text-white mt-4 italic">The Art of the Dastorkon</h2>
+                <p class="text-slate-400 mt-6 max-w-2xl mx-auto italic">"A table without bread is like a day without the sun."</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                
+                <div class="md:col-span-7 bg-white/5 border border-white/10 p-10 rounded-[3rem] group hover:bg-white/10 transition">
+                    <div class="flex flex-col md:flex-row gap-8">
+                        <div class="md:w-1/2">
+                            <h3 class="text-3xl font-bold text-white mb-4">Beshbarmak</h3>
+                            <p class="text-slate-400 mb-6 leading-relaxed">The king of Kyrgyz cuisine. It translates to <b>"Five Fingers"</b> because nomads traditionally ate it by hand. It consists of finely chopped boiled meat (lamb or horse) mixed with thin noodles and a rich onion broth called <b>chyk</b>.</p>
+                            <div class="flex items-center gap-2 text-red-500 font-bold uppercase text-xs tracking-widest">
+                                <i class="fa-solid fa-star"></i> National Dish
+                            </div>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1541544741938-0af808871cc0?q=80&w=400" class="md:w-1/2 h-64 object-cover rounded-3xl group-hover:rotate-2 transition">
+                    </div>
+                </div>
+
+                <div class="md:col-span-5 bg-gradient-to-br from-amber-500 to-orange-700 p-10 rounded-[3rem] text-white flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-3xl font-bold mb-4">Boorsook</h3>
+                        <p class="text-white/80 leading-relaxed">Square pieces of fried dough that are the soul of any celebration. Thousands are made for weddings and funerals, symbolizing the blessings of the ancestors.</p>
+                    </div>
+                    <div class="mt-8 text-6xl opacity-20 self-end">
+                        <i class="fa-solid fa-wheat-awn"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
+            
+            <div class="relative bg-slate-800 rounded-[3rem] text-white p-10 flex flex-col items-center text-center overflow-hidden h-96 transition-transform hover:scale-105">
+                <img src="https://s.yimg.com/ny/api/res/1.2/6ggsdaY4EX.r2Lz88jK3gQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTE1NjA7aD04NzY7Y2Y9d2VicA--/https://media.zenfs.com/en/food_republic_969/77665ed06244268e3adc761dd53e8e9c" class="absolute inset-0 w-full h-full object-cover opacity-20" alt="Kumis background">
+                <div class="relative z-10 flex flex-col items-center text-center px-4 center justify-center h-full">
+                    <h3 class="text-3xl font-bold mb-4">Kumis</h3>
+                    <p class="text-slate-300 text-sm">Fermented mare's milk. It’s slightly alcoholic, fizzy, and considered a health elixir for the nomadic heart.</p>
+                </div>
+            </div>
+
+            <div class="relative bg-slate-800 rounded-[3rem] text-white p-10 flex flex-col items-center text-center overflow-hidden h-96 transition-transform hover:scale-105">
+                <img src="https://images.squarespace-cdn.com/content/v1/63bd68c0216f6912b6e9a038/438e734d-8dd9-4cc2-aafc-87360fe11a07/shashleek.JPG" class="absolute inset-0 w-full h-full object-cover opacity-20" alt="Samsa background">
+                <div class="relative z-10 flex flex-col items-center text-center px-4 center justify-center h-full">
+                    <h3 class="text-3xl font-bold mb-4">Tandyr Samsa</h3>
+                    <p class="text-slate-300 text-sm">Flaky pastry pockets filled with meat and onions, baked on the walls of a traditional clay oven (Tandyr).</p>
+                </div>
+            </div>
+
+            <div class="relative bg-slate-800 rounded-[3rem] text-white p-10 flex flex-col items-center text-center overflow-hidden h-96 transition-transform hover:scale-105">
+                <img src="https://nomads-life.com/wp-content/uploads/2024/12/lagman-Bishkek.webp" class="absolute inset-0 w-full h-full object-cover opacity-20" alt="Lagman background">
+                <div class="relative z-10 flex flex-col items-center text-center px-4 center justify-center h-full">
+                    <h3 class="text-3xl font-bold mb-4">Lagman</h3>
+                    <p class="text-slate-300 text-sm">Hand-pulled long noodles served with spicy peppers, meat, and vegetables. Influenced by the Silk Road's Dungan culture.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto py-24 px-6">
+    <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-black text-slate-800 mb-4">Nomadic Etiquette</h2>
+        <p class="text-slate-500 max-w-2xl mx-auto">In Kyrgyzstan, hospitality is a social law. Following these unwritten rules will turn you from a tourist into a guest of honor.</p>
+    </div>
+
+    <div class="space-y-8">
+        
+        <div class="flex flex-col md:flex-row items-center gap-8 bg-white p-10 rounded-[3rem] border-2 border-slate-100 hover:border-emerald-200 transition-colors shadow-sm group">
+            <div class="text-5xl text-emerald-600 bg-emerald-50 w-24 h-24 flex items-center justify-center rounded-full shrink-0 group-hover:scale-110 transition duration-300">
+                <i class="fa-solid fa-mug-hot"></i>
+            </div>
+            <div>
+                <h3 class="text-3xl font-black mb-4">The "Respectful Pour" Ritual</h3>
+                <p class="text-slate-600 leading-relaxed">
+                    When you are served tea in a Kyrgyz home, notice that the host only fills the cup (piala) <b>halfway</b>. This isn't because they are stingy—it's a sign of respect! It means they want the tea to stay hot and they want to keep refilling it for you, ensuring you always have a fresh cup and a reason to stay and talk.
+                </p>
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row items-center gap-8 bg-white p-10 rounded-[3rem] border-2 border-slate-100 hover:border-amber-200 transition-colors shadow-sm group">
+            <div class="text-5xl text-amber-600 bg-amber-50 w-24 h-24 flex items-center justify-center rounded-full shrink-0 group-hover:scale-110 transition duration-300">
+                <i class="fa-solid fa-bread-slice"></i>
+            </div>
+            <div>
+                <h3 class="text-3xl font-black mb-4">The Sacred Bread Rule</h3>
+                <p class="text-slate-600 leading-relaxed">
+                    Never place a piece of bread (nan) <b>upside down</b> on the table. In nomadic culture, bread is the most sacred sustenance. To place it face-down is seen as a sign of deep disrespect to the earth's blessings. Always <b>tear bread by hand</b>—never use a knife, as using a blade on bread is considered aggressive and improper.
+                </p>
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row items-center gap-8 bg-white p-10 rounded-[3rem] border-2 border-slate-100 hover:border-purple-200 transition-colors shadow-sm group">
+            <div class="text-5xl text-purple-600 bg-purple-50 w-24 h-24 flex items-center justify-center rounded-full shrink-0 group-hover:scale-110 transition duration-300">
+                <i class="fa-solid fa-couch"></i>
+            </div>
+            <div>
+                <h3 class="text-3xl font-black mb-4">The "Tör" (Place of Honor)</h3>
+                <p class="text-slate-600 leading-relaxed">
+                    When entering a house or yurt, the host will guide you to the <b>Tör</b>—the seat directly opposite the entrance. This is the <b>place of honor</b> reserved for elders and respected guests. Sitting here means you are under the family's full protection. Never sit there uninvited, as it is a position of great social responsibility!
+                </p>
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row items-center gap-8 bg-white p-10 rounded-[3rem] border-2 border-slate-100 hover:border-blue-200 transition-colors shadow-sm group">
+            <div class="text-5xl text-blue-600 bg-blue-50 w-24 h-24 flex items-center justify-center rounded-full shrink-0 group-hover:scale-110 transition duration-300">
+                <i class="fa-solid fa-hands-praying"></i>
+            </div>
+            <div>
+                <h3 class="text-3xl font-black mb-4">The "Omin" Blessing</h3>
+                <p class="text-slate-600 leading-relaxed">
+                    At the end of a meal, locals perform a gesture of cupping their palms in front of their face and bringing them down while saying <b>"Omin."</b> This is a ritual of gratitude for the food shared. Joining in this gesture is a beautiful way to show your hosts that you appreciate their hospitality and the connection made at the table.
+                </p>
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row items-center gap-8 bg-white p-10 rounded-[3rem] border-2 border-slate-100 hover:border-red-200 transition-colors shadow-sm group">
+            <div class="text-5xl text-red-600 bg-red-50 w-24 h-24 flex items-center justify-center rounded-full shrink-0 group-hover:scale-110 transition duration-300">
+                <i class="fa-solid fa-bone"></i>
+            </div>
+            <div>
+                <h3 class="text-3xl font-black mb-4">Ustuukan: The Meat Code</h3>
+                <p class="text-slate-600 leading-relaxed">
+                    During a traditional feast, meat is distributed based on a guest's <b>age and status</b>. The most honored guest might receive the sheep's head or a specific pelvic bone. If you are handed a specific cut, it is a public declaration of your importance. Accept it with both hands as a sign of mutual respect.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <footer class="bg-slate-900 text-white/50 py-12 text-center border-t border-white/5">
+        <p class="text-sm">&copy; 2026 Karsten Gabriel Valentin.</p>
+    </footer>
+
+</body>
+</html>
